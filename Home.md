@@ -22,3 +22,6 @@ In addition:
 * The WRENCH decides what action takes place (you can have a mode that flips the normal crouch-click logic for example)
 
 * Guidelines for common functionality easily available.
+
+# How do I use it?
+See [[Implementing|implementing]]

@@ -1,4 +1,8 @@
-# 1 (a) Add the API to your project - Soft dependency
+# 1. Add Dependency
+
+You can use a soft or hard dependency. Hard is ideal, but I'm not gonna force your hand.
+
+## (a) Soft Dependency
 
 	repositories {
 		maven {
@@ -12,7 +16,7 @@
 
 Replace `<version>` with your desired version.
 
-# 1 (b) Add the API to your project - Hard dependency
+## (b) Hard Dependency
 
 	repositories {
 		maven {

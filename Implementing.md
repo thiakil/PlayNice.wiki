@@ -35,32 +35,5 @@ In a common class is desirable if you're going to use it in more than one place.
     @CapabilityInject(IWrench.class)
     public static Capability<IWrench> WRENCH_CAPABILITY = null;
 
-# 3 - Wrench
-
-## 3.1 Override `initCapabilities` in your `Item` class
-
-    @Override
-	public ICapabilityProvider initCapabilities(ItemStack stack, NBTTagCompound nbt){
-		return <provider>;
-	}
-
-Replace `<provider>` with your `ICapabilityProvider`, it can be a separate class, or simply `this`.
-
-## 3.2 (a) In your `ICapabilityProvider`, provide the default instance
-
-	@Override
-	public boolean hasCapability(Capability<?> capability, @Nullable EnumFacing facing) {
-		return capability == WRENCH_CAPABILITY;
-	}
-
-	@Override
-	@SuppressWarnings("unchecked")
-	public <T> T getCapability(Capability<T> capability, @Nullable EnumFacing facing) {
-		return capability == WRENCH_CAPABILITY ? (T)WRENCH_CAPABILITY.getDefaultInstance() : null;
-	}
-
-See [DefaultWrench](https://github.com/thiakil/WeCanHaveNiceThings/blob/master/src/main/java/com/thiakil/wecanhavenicethings/capabilities/DefaultWrench.java) for the default behaviour.
-
-## 3.2 (b) Provide your implementation of IWrench
-
-As in 3.2 (a), but substitute `(T)WRENCH_CAPABILITY.getDefaultInstance()` with your instance.
+# 3 Wrench or Block/Tile?
+See [[Wrench|implement-wrench]] or [[Block|implement-block]]

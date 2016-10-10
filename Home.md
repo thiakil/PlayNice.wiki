@@ -11,7 +11,7 @@ It uses Forge Capabilities, and with no real items, the test items can be disabl
 
 In addition:
 
-* The interface need not be stripped should this mod not be present.
+* The interface need not necessarily be stripped should this mod not be present.
 
 * You don't need to implement the Interface in your main class.
 

@@ -35,5 +35,5 @@ In a common class is desirable if you're going to use it in more than one place.
     @CapabilityInject(IWrench.class)
     public static Capability<IWrench> WRENCH_CAPABILITY = null;
 
-# 3 Wrench or Block/Tile?
+# 3 Next Steps
 See [[Wrench|implement-wrench]] or [[Block|implement-block]]

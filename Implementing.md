@@ -30,7 +30,7 @@ Replace `<version>` with your desired version.
 
 Replace `<version>` with your desired version. This will make sure the mod is loaded in your dev environment, so you can add it to the dependencies in your `@Mod`
 
-# 2 Store a reference for the capability
+# 2. Store a reference for the capability
 
 In a common class is probably desirable if you're going to use it in more than one place.
 
@@ -39,5 +39,5 @@ In a common class is probably desirable if you're going to use it in more than o
     @CapabilityInject(IWrench.class)
     public static Capability<IWrench> WRENCH_CAPABILITY = null;
 
-# 3 Next Steps
+# 3. Next Steps
 See [[Wrench|Implementing-on-Wrench]] or [[Block|Implementing-on-Block]]

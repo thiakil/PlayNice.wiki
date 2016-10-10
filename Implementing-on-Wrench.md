@@ -30,5 +30,5 @@ See [DefaultWrench](https://github.com/thiakil/WeCanHaveNiceThings/blob/master/s
 
 As in 2a, but substitute `(T)WRENCH_CAPABILITY.getDefaultInstance()` with your instance. See the javadoc or [[Block|implementing-block]] for how the interface works.
 
-3. In your Use function
+#3. In your Use function
 `onItemUse`pipeline **must** pass through to Block.onBlockActivated() at some point. Remember the rest of the [[Guidelines|Usage-Guidelines]]

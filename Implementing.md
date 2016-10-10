@@ -36,4 +36,4 @@ In a common class is desirable if you're going to use it in more than one place.
     public static Capability<IWrench> WRENCH_CAPABILITY = null;
 
 # 3 Next Steps
-See [[Wrench|implement-wrench]] or [[Block|implement-block]]
+See [[Wrench|Implementing-on-Wrench]] or [[Block|Implementing-on-Block]]

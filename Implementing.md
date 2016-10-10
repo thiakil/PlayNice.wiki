@@ -28,7 +28,7 @@ Replace `<version>` with your desired version. This will make sure the mod is lo
 
 # 2 Store a reference for the capability
 
-In a common class is desirable if you're going to use it in more than one place.
+In a common class is probably desirable if you're going to use it in more than one place.
 
     import com.thiakil.wecanhavenicethings.api.capabilities.IWrench;
     

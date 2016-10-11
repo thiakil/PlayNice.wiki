@@ -8,9 +8,11 @@ Remember this will be null if the mod is not present.
     @CapabilityInject(IWrench.class)
     public static Capability<IWrench> WRENCH_CAPABILITY = null;
 
-# 2. Test for Capibility on ItemStack
+# 2. Test for Capability on ItemStack
 
     if (heldItem.hasCapability(WRENCH_CAPABILITY, null))
+
+If this returns true, you can assume the item is a 'wrench.' If that is all you want you can stop here.
 
 # 3. Get the Interface
 
